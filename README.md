@@ -1,0 +1,1 @@
+A defense-in-depth security design for a hybrid cloud network, combining firewall rules, IDS/IPS placement and malware defenses. Includes a network topology diagram and a risk assessment of 8 threats.
